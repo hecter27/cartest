@@ -1,0 +1,4 @@
+tx5_w.webp, tx5_g.webp
+Source: Poly Haven (https://polyhaven.com), CC0 1.0 Universal (public domain).
+asphalt_02, rectangular_facade_tiles_02, long_white_tiles, rounded_square_tiled_wall, anti_skid_tiles, red_brick_pavers,
+rusty_metal_shutter, worn_corrugated_iron, worn_mossy_plasterwall. Cropped, re-laid, relit and recoloured for this game.

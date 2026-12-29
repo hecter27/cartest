@@ -1,0 +1,3 @@
+r235/sk5_*：天空圖，由 Poly Haven（polyhaven.com）的 CC0 1.0（公眾領域）HDRI 轉製：
+kloofendal_48d_partly_cloudy_puresky、kloofendal_overcast_puresky、belfast_sunset_puresky、kloppenheim_07_puresky。
+只保留雲的明暗、形狀與低解析顏色；不是新竹實拍。CC0 不要求標示，這裡只作來源紀錄。
