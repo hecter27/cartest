@@ -1,0 +1,2 @@
+pd_k7.webp：第 237 次。由 r236/pd_k.webp（Microsoft Rocketbox Male_Child_01，MIT License，Copyright (c) 2020 Microsoft，全文見 r235/LICENSE-ROCKETBOX.md）加上自己用程式畫的髮絲（tools/under237/pd_hair7.py）。
+Derived from Microsoft Rocketbox avatars, MIT License. Hair strands painted procedurally for this project.
