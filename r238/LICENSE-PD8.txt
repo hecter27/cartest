@@ -1,0 +1,2 @@
+pd_k8.webp：第 238 次。由 r237/pd_k7.webp（Microsoft Rocketbox Male_Child_01，MIT License，Copyright (c) 2020 Microsoft，全文見 r235/LICENSE-ROCKETBOX.md）加上自己用程式畫的女孩臉、男孩瀏海、深棕虹膜（tools/under238/pd_face8.py）。
+Derived from Microsoft Rocketbox avatars, MIT License. Face, fringe and iris painted procedurally for this project.
